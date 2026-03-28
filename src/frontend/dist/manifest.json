@@ -1,0 +1,17 @@
+{
+  "name": "RGpix - Drone Survey Platform",
+  "short_name": "RGpix",
+  "description": "Professional drone image management and 2D map viewer platform",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
